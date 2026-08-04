@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="assets/PREDMAINT.png" alt="Predictive Maintenance MLOps Banner" width="100%">
+</p>
+
+# End-to-End MLOps Pipeline for Predictive Maintenance
+
+
 # 🚀 Predictive Maintenance using MLOps
 
 An end-to-end **MLOps pipeline** for **multi-class predictive maintenance classification** built using Python, MLflow, Optuna, Evidently AI, SHAP, and XGBoost.
