@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/PREDMAINT.png" width="100%">
+  <img src="assets/banner.png" width="100%">
 </p>
 
 # End-to-End MLOps Pipeline for Predictive Maintenance
