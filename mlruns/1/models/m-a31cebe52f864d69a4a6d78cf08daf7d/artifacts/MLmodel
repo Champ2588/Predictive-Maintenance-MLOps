@@ -1,0 +1,39 @@
+artifact_path: /Users/champworld/data base /Capstone/MLOps Assignment - Files/mlruns/1/models/m-a31cebe52f864d69a4a6d78cf08daf7d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.13
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: pickle
+    sklearn_version: 1.7.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.14.0
+model_id: m-a31cebe52f864d69a4a6d78cf08daf7d
+model_size_bytes: 4612659
+model_uuid: m-a31cebe52f864d69a4a6d78cf08daf7d
+prompts: null
+run_id: f4690b825873469194177e20c1bd98b8
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "Type_enc", "required": true}, {"type": "double",
+    "name": "Air temperature", "required": true}, {"type": "double", "name": "Process
+    temperature", "required": true}, {"type": "long", "name": "Rotational speed",
+    "required": true}, {"type": "double", "name": "Torque", "required": true}, {"type":
+    "long", "name": "Tool wear", "required": true}, {"type": "double", "name": "Power_W",
+    "required": true}, {"type": "double", "name": "Temp_diff", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-08-03 09:58:18.012491'

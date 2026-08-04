@@ -1,0 +1,22 @@
+artifact_path: /Users/champworld/data base /Capstone/MLOps Assignment - Files/mlruns/2/models/m-c941eb4e8d6a47c7946d3bc644d38918/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.13
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.3.0
+mlflow_version: 3.14.0
+model_id: m-c941eb4e8d6a47c7946d3bc644d38918
+model_size_bytes: 1931312
+model_uuid: m-c941eb4e8d6a47c7946d3bc644d38918
+prompts: null
+run_id: 74bf5294a67944d3b8662e70cae064c4
+utc_time_created: '2026-08-03 09:15:03.911162'
